@@ -45,6 +45,7 @@
 |--------|----------|
 | The Verge | `https://www.theverge.com/rss/index.xml` |
 | The Register | `https://www.theregister.com/headlines.atom` |
+| Burt Brief | `https://brief.burts.ai/rss.xml` |
 | DeepMind | `https://deepmind.com/blog/feed/basic/` |
 | Wired | `https://www.wired.com/feed/rss` |
 | Ars Technica | `http://feeds.arstechnica.com/arstechnica/index/` |
